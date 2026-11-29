@@ -1,13 +1,46 @@
 {
   "version": 4,
-  "brief_date": "2026 · 11 · 28",
-  "last_updated": "2026-11-28 16:53 CET",
+  "brief_date": "2026 · 11 · 29",
+  "last_updated": "2026-11-29 16:55 CET",
   "target_daily": 10,
-  "match_score": 78,
+  "match_score": 75,
   "search_state": {
-    "backfill_page": 7
+    "backfill_page": 9
   },
   "papers": [
+    {
+      "id": "W7240055241",
+      "doi": "https://doi.org/10.1002/anie.3924924",
+      "title": "Revealing Oxidation‐State‐Dependent Selectivity in Urea Electrosynthesis Over Stabilized Co/CoO x Surfaces",
+      "topic": "mechanism",
+      "topic_label": "Electroanalysis & mechanism",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_issn": [
+        "1433-7851",
+        "1521-3773"
+      ],
+      "impact_factor": "17.6",
+      "quartile": "JCR Q1",
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-11-25",
+      "abstract": "Electrocatalytic upgrading of CO2 and nitrogen wastes offers a sustainable route for urea synthesis, yet its selectivity is limited by competing parallel reactions and operando catalyst reconstruction. Here, using cobalt-based model catalysts, we demonstrate that product partitioning among competing pathways can be selectively directed by metallic and oxidized cobalt phases. By introducing oxophilic Cr3+ to retard cathodic over-reduction of cobalt oxides, we stabilize a non-equilibrium Co/CoOx surface under working conditions. The optimized Co@CoOx-Cr1 catalyst achieves a urea Faradaic efficiency of 40.1 ± 1.1% and a yield rate of 102.27 ± 3.31 mmol h-1 gcat -1 under pressurized CO2 at -0.3 V vs. RHE. In situ spectroscopy and theoretical calculations support a proposed oxidation-state-dependent relay mechanism in which metallic Co favors CO2-to-*CO conversion, stabilized CoOx motifs may promote *NH2 formation, and their interface is inferred to facilitate *CO─*NH2 coupling for urea formation. This work identifies the controlled stabilization of coexisting phases with distinct oxidation states as a strategy for steering selectivity in multi-reactant electrocatalysis.",
+      "methods_summary": "In situ spectroscopy and theoretical calculations support a proposed oxidation-state-dependent relay mechanism in which metallic Co favors CO2-to-*CO conversion, stabilized CoOx motifs may promote *NH2 formation, and their interface is inferred to facilitate *CO─*NH2 coupling for urea formation.",
+      "key_findings": "The optimized Co@CoOx-Cr1 catalyst achieves a urea Faradaic efficiency of 40.1 ± 1.1% and a yield rate of 102.27 ± 3.31 mmol h-1 gcat -1 under pressurized CO2 at -0.3 V vs. In situ spectroscopy and theoretical calculations support a proposed oxidation-state-dependent relay mechanism in which metallic Co favors CO2-to-*CO conversion, stabilized CoOx motifs may promote *NH2 formation, and their interface is inferred to facilitate *CO─*NH2 coupling for urea formation.",
+      "tags": [
+        "co2",
+        "mechanism",
+        "in situ",
+        "operando",
+        "faradaic efficiency",
+        "yield",
+        "selectivity"
+      ],
+      "score": 75,
+      "url": "https://doi.org/10.1002/anie.3924924",
+      "archive": false,
+      "pushed_date": "2026-11-29"
+    },
     {
       "id": "W7240267477",
       "doi": "https://doi.org/10.26599/nr.2026.94909348",
@@ -36,7 +69,7 @@
       ],
       "score": 85,
       "url": "https://doi.org/10.26599/nr.2026.94909348",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-11-28"
     },
     {
@@ -66,7 +99,7 @@
       ],
       "score": 71,
       "url": "https://doi.org/10.3389/fbioe.2026.1888370",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-11-28"
     },
     {
