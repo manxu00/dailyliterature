@@ -1,13 +1,108 @@
 {
   "version": 4,
-  "brief_date": "2026 · 11 · 29",
-  "last_updated": "2026-11-29 16:55 CET",
+  "brief_date": "2026 · 11 · 30",
+  "last_updated": "2026-11-30 20:49 CET",
   "target_daily": 10,
-  "match_score": 75,
+  "match_score": 76,
   "search_state": {
-    "backfill_page": 9
+    "backfill_page": 11
   },
   "papers": [
+    {
+      "id": "W7238786515",
+      "doi": "https://doi.org/10.3390/molecules31224229",
+      "title": "Electrochemical CO2 Carboxylation of Benzylamine Derivatives for Phenylacetic Acid Synthesis",
+      "topic": "mechanism",
+      "topic_label": "Electroanalysis & mechanism",
+      "journal": "Molecules",
+      "journal_issn": [
+        "1420-3049",
+        "1433-1373"
+      ],
+      "impact_factor": null,
+      "quartile": null,
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-11-20",
+      "abstract": "Herein, we describe a facile electrochemical synthesis of phenylacetic acid derivatives through the addition of benzylamine to CO2. This electrosynthetic protocol offers several attractive advantages, including operational simplicity and mild reaction conditions. Furthermore, gram-scale reactions and the synthesis of pharmaceutically relevant intermediates underscore the practical utility of this approach. A plausible reaction mechanism is put forward based on a set of mechanistic probing experiments, including cyclic voltammetry experiments, divided-cell experiments, carbanion trapping experiments, and intermittent power on-off experiments.",
+      "methods_summary": "A plausible reaction mechanism is put forward based on a set of mechanistic probing experiments, including cyclic voltammetry experiments, divided-cell experiments, carbanion trapping experiments, and intermittent power on-off experiments.",
+      "key_findings": "Furthermore, gram-scale reactions and the synthesis of pharmaceutically relevant intermediates underscore the practical utility of this approach. A plausible reaction mechanism is put forward based on a set of mechanistic probing experiments, including cyclic voltammetry experiments, divided-cell experiments, carbanion trapping experiments, and intermittent power on-off experiments.",
+      "tags": [
+        "electrochemical synthesis",
+        "co2",
+        "reaction mechanism",
+        "mechanistic",
+        "mechanism",
+        "cyclic voltammetry",
+        "voltammetry"
+      ],
+      "score": 82,
+      "url": "https://doi.org/10.3390/molecules31224229",
+      "archive": false,
+      "pushed_date": "2026-11-30"
+    },
+    {
+      "id": "W7165634834",
+      "doi": "https://doi.org/10.1002/anie.4379815",
+      "title": "Regulating the Adsorption Configuration of Intermediates to Construct C─N Bonds From CO 2 for High‐Efficiency N, N ‐Dimethylformamide Electrosynthesis",
+      "topic": "mechanism",
+      "topic_label": "Electroanalysis & mechanism",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_issn": [
+        "1433-7851",
+        "1521-3773"
+      ],
+      "impact_factor": "17.6",
+      "quartile": "JCR Q1",
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-06-23",
+      "abstract": "N, N-Dimethylformamide (DMF) is a widely used chemical reagent often described as a \"universal solvent\" due to its exceptional solvating capabilities. A sustainable synthesis route involves the green electrochemical coupling of CO2 with dimethylamine (DMA). However, the rational design of highly efficient catalysts for this transformation remains constrained by a limited mechanistic understanding of the key reactive intermediates governing the process. In this study, *COO is identified as the pivotal intermediate facilitating C─N coupling, a finding substantiated by in situ Fourier transform infrared spectroscopy (FT-IR) and online differential mass spectrometry (DEMS). Complementary Raman spectroscopy analyses further revealed that the intermediate adopts a stable chair-like configuration, characterized by dual-coordinated adsorption through both C and O atoms. Based on these mechanistic insights, a ZnCu catalyst was engineered that facilitates efficient CO2 activation while simultaneously stabilizing this adsorption configuration, thereby enhancing the C─N coupling pathway. As a result, a DMF Faradaic efficiency (FEDMF) of 51% and a production rate of 575 mmol·g-1·h-1 are achieved, outperforming all previously reported catalytic systems under comparable conditions. This study establishes a robust framework for understanding and optimizing C─N coupling via precise intermediate stabilization.",
+      "methods_summary": "In this study, *COO is identified as the pivotal intermediate facilitating C─N coupling, a finding substantiated by in situ Fourier transform infrared spectroscopy (FT-IR) and online differential mass spectrometry (DEMS). Complementary Raman spectroscopy analyses further revealed that the intermediate adopts a stable chair-like configuration, characterized by dual-coordinated adsorption through both C and O atoms.",
+      "key_findings": "Complementary Raman spectroscopy analyses further revealed that the intermediate adopts a stable chair-like configuration, characterized by dual-coordinated adsorption through both C and O atoms. However, the rational design of highly efficient catalysts for this transformation remains constrained by a limited mechanistic understanding of the key reactive intermediates governing the process.",
+      "tags": [
+        "co2",
+        "mechanistic",
+        "intermediate",
+        "in situ",
+        "solvent",
+        "faradaic efficiency"
+      ],
+      "score": 75,
+      "url": "https://doi.org/10.1002/anie.4379815",
+      "archive": false,
+      "pushed_date": "2026-11-30"
+    },
+    {
+      "id": "W7233913941",
+      "doi": "https://doi.org/10.1039/d6cc06100a",
+      "title": "Derivatization of indoles with CO 2: benchmark and showcase of CO 2 fixation reactions",
+      "topic": "core",
+      "topic_label": "Organic CO₂ electrosynthesis",
+      "journal": "Chemical Communications",
+      "journal_issn": [
+        "1359-7345",
+        "1364-548X"
+      ],
+      "impact_factor": "4.3",
+      "quartile": "JCR Q2",
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-11-16",
+      "abstract": "The synthesis of value-added organic compounds with carbon dioxide (CO2) is highly appealing from the viewpoint of sustainable organic synthesis. On the other hand, considerable efforts have been devoted to the synthesis of indole derivatives because there are many indole-containing functional materials as well as natural products and drugs showing biological and pharmaceutical activities. In this review, we provide an overview of the functionalization of indoles with CO2. Various synthetic methods including metal catalysis, organocatalysis, electrocatalysis, photoredox catalysis, and reduction methods such as hydrosilylation and hydroboration have been applied to indoles and/or CO2 to effect chemical reactions such as carboxylation, carbonylation, methylation, methylenation, and aromatic ring formation. Indoles are good benchmark substrates that are suitable not only for the exploration of new CO2 fixation reactions but also for the demonstration of the synthetic power of newly developed CO2 fixation methods. The examples summarized here illuminate past achievements and current trends in organic synthesis using CO2.",
+      "methods_summary": "The available abstract does not describe the experimental or electroanalytical methods in enough detail.",
+      "key_findings": "The examples summarized here illuminate past achievements and current trends in organic synthesis using CO2.",
+      "tags": [
+        "co2 fixation",
+        "carbon dioxide",
+        "co2",
+        "redox"
+      ],
+      "score": 70,
+      "url": "https://doi.org/10.1039/d6cc06100a",
+      "archive": false,
+      "pushed_date": "2026-11-30"
+    },
     {
       "id": "W7240055241",
       "doi": "https://doi.org/10.1002/anie.3924924",
@@ -38,7 +133,7 @@
       ],
       "score": 75,
       "url": "https://doi.org/10.1002/anie.3924924",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-11-29"
     },
     {
