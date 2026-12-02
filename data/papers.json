@@ -1,13 +1,44 @@
 {
   "version": 4,
-  "brief_date": "2026 · 11 · 30",
-  "last_updated": "2026-11-30 20:49 CET",
+  "brief_date": "2026 · 12 · 02",
+  "last_updated": "2026-12-02 04:46 CET",
   "target_daily": 10,
-  "match_score": 76,
+  "match_score": 77,
   "search_state": {
-    "backfill_page": 11
+    "backfill_page": 13
   },
   "papers": [
+    {
+      "id": "W7236410457",
+      "doi": "https://doi.org/10.1128/aem.01751-26",
+      "title": "Comparative transcriptomics reveals the electrosynthesis mechanisms of Sporomusa ovata under different reduction potentials",
+      "topic": "mechanism",
+      "topic_label": "Electroanalysis & mechanism",
+      "journal": "Applied and Environmental Microbiology",
+      "journal_issn": [
+        "0099-2240",
+        "1070-6291",
+        "1098-5336"
+      ],
+      "impact_factor": null,
+      "quartile": null,
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-11-18",
+      "abstract": "Understanding the metabolic mechanism of Sporomusa ovata is crucial for the practical applications of microbial electrosynthesis systems (MESs), a promising technology to sequester CO2. This study aims to investigate the electrosynthesis mechanisms of S. ovata under different cathodic potentials using comparative transcriptomics. As the cathodic potential became more negative from -0.4 to -0.7 V (vs standard hydrogen electrode [SHE]), acetate synthesis in MESs increased from 0.59 ± 0.05 to 6.03 ± 0.23 mM, while electron recovery efficiency decreased from 117.7 ± 6.8% to 52.5 ± 2.4%. Transcriptional analysis revealed that H2-mediated indirect extracellular electron uptake may be the core mechanism of S. ovata at -0.7 and -0.4 V. At both potentials, S. ovata relied on ATP synthesis from membrane hydrogenase-dependent respiratory chains. Compared with -0.4 V, upregulation of hydABC at -0.7 V enhanced cytoplasmic hydrogenase-based reducing power, dominating CO2 fixation via the Wood-Ljungdahl pathway. Compared with -0.7 V, the transcriptional activity of membrane hydrogenase (hupSL, hydA2B2) and higher expression of membrane electron transport components reflected the importance of the membrane-bound respiratory chain for S. ovata survival at -0.4 V. This work provides strategies for fine-tuning MESs to optimize energy efficiency and product specificity in sustainable biomanufacturing.IMPORTANCEMicrobial electrosynthesis (MES) is a promising CO2 sequestration technology and contributes to climate mitigation. Sporomusa ovata has been widely used as a cathode catalyst in MES research due to its extracellular respiratory capacity and two distinct H+-driven respiratory chains for chemolithoautotrophy. Understanding the electron transfer and metabolic mechanisms from cathodic potentials to S. ovata is important for the implementation of MES. This study demonstrated that cathodic potential regulated gene expression in S. ovata by driving metabolic switching involving energy conversion and electron transfer. In particular, expression of cytoplasmic and cytochrome b-containing hydrogenases was modulated under cathodic potentials of -0.7 and -0.4 V, respectively. The results broaden our understanding of microbial metabolic adaptation to diverse environments and provide valuable insights into how such adaptive processes can be manipulated for MES applications.",
+      "methods_summary": "The available abstract does not describe the experimental or electroanalytical methods in enough detail.",
+      "key_findings": "As the cathodic potential became more negative from -0.4 to -0.7 V (vs standard hydrogen electrode [SHE]), acetate synthesis in MESs increased from 0.59 ± 0.05 to 6.03 ± 0.23 mM, while electron recovery efficiency decreased from 117.7 ± 6.8% to 52.5 ± 2.4%. Transcriptional analysis revealed that H2-mediated indirect extracellular electron uptake may be the core mechanism of S. ovata at -0.7 and -0.4 V.",
+      "tags": [
+        "co2 fixation",
+        "co2",
+        "mechanism",
+        "electron transfer"
+      ],
+      "score": 77,
+      "url": "https://doi.org/10.1128/aem.01751-26",
+      "archive": false,
+      "pushed_date": "2026-12-02"
+    },
     {
       "id": "W7238786515",
       "doi": "https://doi.org/10.3390/molecules31224229",
@@ -38,7 +69,7 @@
       ],
       "score": 82,
       "url": "https://doi.org/10.3390/molecules31224229",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-11-30"
     },
     {
@@ -70,7 +101,7 @@
       ],
       "score": 75,
       "url": "https://doi.org/10.1002/anie.4379815",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-11-30"
     },
     {
@@ -100,7 +131,7 @@
       ],
       "score": 70,
       "url": "https://doi.org/10.1039/d6cc06100a",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-11-30"
     },
     {
