@@ -1,11 +1,11 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 02",
-  "last_updated": "2026-12-02 04:46 CET",
+  "brief_date": "2026 · 12 · 03",
+  "last_updated": "2026-12-03 09:26 CET",
   "target_daily": 10,
-  "match_score": 77,
+  "match_score": 0,
   "search_state": {
-    "backfill_page": 13
+    "backfill_page": 15
   },
   "papers": [
     {
@@ -36,7 +36,7 @@
       ],
       "score": 77,
       "url": "https://doi.org/10.1128/aem.01751-26",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-12-02"
     },
     {
