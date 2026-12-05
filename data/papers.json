@@ -1,13 +1,42 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 04",
-  "last_updated": "2026-12-04 16:30 CET",
+  "brief_date": "2026 · 12 · 05",
+  "last_updated": "2026-12-05 16:59 CET",
   "target_daily": 10,
-  "match_score": 0,
+  "match_score": 72,
   "search_state": {
-    "backfill_page": 17
+    "backfill_page": 19
   },
   "papers": [
+    {
+      "id": "W7239427381",
+      "doi": "https://doi.org/10.1021/acsappcat.6c00163",
+      "title": "Integrating Enzymatic Catalysis and Photocatalysis with Covalent Organic Frameworks",
+      "topic": "mechanism",
+      "topic_label": "Electroanalysis & mechanism",
+      "journal": "ACS Applied Catalysis",
+      "journal_issn": [
+        "3071-4559"
+      ],
+      "impact_factor": null,
+      "quartile": null,
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-11-24",
+      "abstract": "Photoenzyme-coupled catalytic systems (PECCS) integrate enzymatic catalysis with photocatalysis, unlocking the catalytic potential of enzyme. Covalent organic frameworks (COFs) can simultaneously function as photocatalysts and provide protective microenvironments for enzymes, making them attractive platforms for constructing efficient PECCS. This Review highlights recent advances in the construction, coupling mechanisms, and catalytic applications of COF-based PECCS. The principal coupling pathways, including cofactor-mediated, H2O2-mediated, radical-mediated, direct-electron-transfer, and photothermally enhanced processes, are systematically summarized, together with their applications in asymmetric synthesis, biomass conversion, CO2 fixation, and environmental remediation. The effects of light absorption, charge separation and transfer, and interfacial electron utilization in COFs on catalytic performance are examined. Furthermore, current challenges regarding material design, interfacial engineering, system stability, and scalable implementation are discussed. Finally, future research directions are highlighted, including data-driven COFs design, targeted interfacial engineering, advanced reactor development, and the expansion of novel reactions. This Review provides insights and references for the rational construction of high-performance COF-based PECCS.",
+      "methods_summary": "The available abstract does not describe the experimental or electroanalytical methods in enough detail.",
+      "key_findings": "This Review highlights recent advances in the construction, coupling mechanisms, and catalytic applications of COF-based PECCS. The principal coupling pathways, including cofactor-mediated, H2O2-mediated, radical-mediated, direct-electron-transfer, and photothermally enhanced processes, are systematically summarized, together with their applications in asymmetric synthesis, biomass conversion, CO2 fixation, and environmental remediation.",
+      "tags": [
+        "co2 fixation",
+        "co2",
+        "mechanism",
+        "radical"
+      ],
+      "score": 72,
+      "url": "https://doi.org/10.1021/acsappcat.6c00163",
+      "archive": false,
+      "pushed_date": "2026-12-05"
+    },
     {
       "id": "W7236410457",
       "doi": "https://doi.org/10.1128/aem.01751-26",
