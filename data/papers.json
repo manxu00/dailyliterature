@@ -1,13 +1,41 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 05",
-  "last_updated": "2026-12-05 16:59 CET",
+  "brief_date": "2026 · 12 · 06",
+  "last_updated": "2026-12-06 17:01 CET",
   "target_daily": 10,
-  "match_score": 72,
+  "match_score": 76,
   "search_state": {
-    "backfill_page": 19
+    "backfill_page": 21
   },
   "papers": [
+    {
+      "id": "W7172538170",
+      "doi": "https://doi.org/10.26434/chemrxiv.15004105/v2",
+      "title": "Data-Driven Discovery of Structure–Reactivity Relationships in Oxidative Addition at Zerovalent Nickel Centers",
+      "topic": "core",
+      "topic_label": "Organic CO₂ electrosynthesis",
+      "journal": "ChemRxiv",
+      "journal_issn": [
+        "2573-2293"
+      ],
+      "impact_factor": null,
+      "quartile": null,
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-08-05",
+      "abstract": "Understanding the factors that control CO 2 insertion into Ni–alkyne complexes is essential for improving the regioselectivity of Ni-catalyzed reductive carboxylation reactions. Here, we combine highperformance computing, experimental validation, and interpretable machine learning to identify structurereactivity relationships governing oxidative cyclization of CO 2 at zerovalent bipyridine–Ni–alkyne complexes. The MACE machine-learning interatomic potential (MLIP) was used to generate a large thermochemical dataset of optimized Ni–alkyne reactants and Type-I/Type-II nickelacycle products, enabling systematic analysis of reaction Gibbs free energies and regioisomer stability across a broad ligandsubstrate space. Experimental IR spectra of representative Ni–alkyne complexes confirmed key structural assignments but also revealed that MACE-optimized geometries underestimate Ni-to-alkyne πbackbonding, leading to systematically blue-shifted alkyne stretching frequencies relative to experiment and DFT. Despite this limitation, MACE-derived relative free energies provided useful thermodynamic descriptors for product regioselectivity when CO 2 insertion was experimentally observed. Equivariant graph neural networks predicted reaction free energies directly from reactant geometries with high accuracy, while GNNExplainer localized the dominant structural information to the Ni–alkyne fragment and nearby alkyne substituents. Complementary random-forest models showed that overall CO 2 -insertion thermodynamics are governed primarily by alkyne sterics, Ni-center accessibility, and product nickelacycle stabilization, whereas regioselectivity is controlled primarily by the electronic asymmetry of the alkyne substituents, with secondary contributions from steric congestion and product metallacycle stability. These results establish a scalable, experimentally anchored workflow for using MLIP-generated datasets and interpretable machine learning to discover chemically meaningful design rules in organometallic CO 2 -functionalization chemistry.",
+      "methods_summary": "Experimental IR spectra of representative Ni–alkyne complexes confirmed key structural assignments but also revealed that MACE-optimized geometries underestimate Ni-to-alkyne πbackbonding, leading to systematically blue-shifted alkyne stretching frequencies relative to experiment and DFT.",
+      "key_findings": "Experimental IR spectra of representative Ni–alkyne complexes confirmed key structural assignments but also revealed that MACE-optimized geometries underestimate Ni-to-alkyne πbackbonding, leading to systematically blue-shifted alkyne stretching frequencies relative to experiment and DFT. Understanding the factors that control CO 2 insertion into Ni–alkyne complexes is essential for improving the regioselectivity of Ni-catalyzed reductive carboxylation reactions.",
+      "tags": [
+        "reductive carboxylation",
+        "epr",
+        "selectivity"
+      ],
+      "score": 76,
+      "url": "https://doi.org/10.26434/chemrxiv.15004105/v2",
+      "archive": false,
+      "pushed_date": "2026-12-06"
+    },
     {
       "id": "W7239427381",
       "doi": "https://doi.org/10.1021/acsappcat.6c00163",
@@ -34,7 +62,7 @@
       ],
       "score": 72,
       "url": "https://doi.org/10.1021/acsappcat.6c00163",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-12-05"
     },
     {
