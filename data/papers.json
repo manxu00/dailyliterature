@@ -1,13 +1,43 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 09",
-  "last_updated": "2026-12-09 22:54 CET",
+  "brief_date": "2026 · 12 · 11",
+  "last_updated": "2026-12-11 00:39 CET",
   "target_daily": 10,
-  "match_score": 0,
+  "match_score": 74,
   "search_state": {
-    "backfill_page": 27
+    "backfill_page": 29
   },
   "papers": [
+    {
+      "id": "W7240070640",
+      "doi": "https://doi.org/10.18910/107114",
+      "title": "fac-Re(2,2’-bipyridine)(CO)3Cl 錯体誘導体の開発とそれを用いた可視光駆動 CO2 還元およびカルボキシル化反応への展開",
+      "topic": "mechanism",
+      "topic_label": "Electroanalysis & mechanism",
+      "journal": "Institutional Repositories DataBase (IRDB)",
+      "journal_issn": [],
+      "impact_factor": null,
+      "quartile": null,
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-09-25",
+      "abstract": "Carbon dioxide (CO2) represents one of the major greenhouse gases responsible for global warming and climate change. At the same time, CO2 has also been regarded as an abundant and non-toxic C1 source for the synthesis of numerous useful small molecules, fuels, and chemicals. Nevertheless, the conversion of CO2 remains highly challenging due to its thermodynamic stability and kinetic inertness. As a result, extensive efforts have been made toward the development of molecular catalysts and catalytic systems for the efficient conversion of CO2 under mild conditions over the past several decades. In this context, fac-Re(2,2'-bipyridine)(CO)3Cl complex (Re-1) is well-recognized for its catalytic activity for visible-light-driven CO2 reduction to carbon monoxide (CO). The complex exhibits promising photophysical properties and structural stability, allowing for ligand modifications to enhance the photocatalytic performance or to integrate the complex moiety into various materials. Importantly, the catalytic mechanism has been well-studied, providing a profound understanding of the working principle of Re-1 and its derivatives. Despite the advancement and understanding, the application of Re-1 and its derivatives to reactions other than CO2 reduction has rarely been studied. In this thesis, the catalytic activities of Re-1 and its derivatives for visible-light-driven CO2 reduction and carboxylation of alkenes using CO2 were investigated. The findings of this thesis are divided into three chapters. Chapter 2 investigated the catalytic activity of Re-1 for the visible-light-driven carboxylation of an alkene with CO2. Under optimized conditions, Re-1 afforded the corresponding carboxylic acid with a high catalytic turnover and excellent regioselectivity, while completely suppressing the formation of CO. Mechanistic studies suggested that the Re-CO2 adduct serves as a key intermediate that reacts with the alkene. This study, therefore, demonstrated the potential of Re-1 to activate and convert CO2 for applications in organic transformations. Chapter 3 focused on the development of derivatives of Re-1 by introducing various functional groups onto the 2,2'-bipyridine ligand at the 5,5'-positions. The newly synthesized complexes were fully characterized by X-ray diffraction analysis, along with spectroscopic and electrochemical techniques. Investigation of the photocatalytic activities revealed that the electronic properties of Re complexes significantly influence their CO2 reduction efficiency. In contrast, similar performance for the carboxylation reaction was observed across all complexes. Further analysis of the reaction indicated that two side reactions, [2+2] photodimerization and hydroacylation, also proceeded under the present system. These results contributed a better understanding of how ligand functionalization affects the catalytic performance, serving as guidance for future development of Re complexes. Chapter 4 reported the design and synthesis of two new Re complexes, which featured functional groups introduced at the 6,6'-positions of the 2,2'-bipyridine ligands. X-ray diffraction analysis confirmed the closer distances between the functional groups and the Re center compared to the 5,5'-functionalized analogues. Spectroscopic and electrochemical characterization revealed that the properties of 5,5'- and 6,6'-functionalized complexes were broadly similar. Notably, the 6,6'-functionalized complexes exhibited higher catalytic activity for CO2 reduction than their 5,5'-analogues. However, the performance for the carboxylation reaction remained relatively unchanged. These findings, along with the results from Chapter 3, contributed to the more refined strategies and understanding toward the design of Re-based molecular catalysts for CO2 conversion. Collectively, the findings presented in this thesis expand the application of Re complexes as catalysts for CO2 conversion and provide a better understanding of the relationship between the properties of these complexes and their catalytic activities.",
+      "methods_summary": "Carbon dioxide (CO2) represents one of the major greenhouse gases responsible for global warming and climate change. Nevertheless, the conversion of CO2 remains highly challenging due to its thermodynamic stability and kinetic inertness.",
+      "key_findings": "Under optimized conditions, Re-1 afforded the corresponding carboxylic acid with a high catalytic turnover and excellent regioselectivity, while completely suppressing the formation of CO. Nevertheless, the conversion of CO2 remains highly challenging due to its thermodynamic stability and kinetic inertness.",
+      "tags": [
+        "carbon dioxide",
+        "co2",
+        "mechanistic",
+        "mechanism",
+        "kinetic",
+        "intermediate",
+        "epr"
+      ],
+      "score": 74,
+      "url": "https://doi.org/10.18910/107114",
+      "archive": false,
+      "pushed_date": "2026-12-11"
+    },
     {
       "id": "W7172538170",
       "doi": "https://doi.org/10.26434/chemrxiv.15004105/v2",
