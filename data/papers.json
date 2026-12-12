@@ -1,13 +1,45 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 11",
-  "last_updated": "2026-12-11 00:39 CET",
+  "brief_date": "2026 · 12 · 12",
+  "last_updated": "2026-12-12 01:00 CET",
   "target_daily": 10,
   "match_score": 74,
   "search_state": {
-    "backfill_page": 29
+    "backfill_page": 31
   },
   "papers": [
+    {
+      "id": "W7171635881",
+      "doi": "https://doi.org/10.26434/chemrxiv.15006687/v3",
+      "title": "The CO2 Concentration Inversion Effect: Definition, Quantitative Mechanistic Basis, and Design Rules for Dilute CO2 Electroreduction",
+      "topic": "optimization",
+      "topic_label": "Condition optimization",
+      "journal": "ChemRxiv",
+      "journal_issn": [
+        "2573-2293"
+      ],
+      "impact_factor": null,
+      "quartile": null,
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-07-29",
+      "abstract": "Reducing CO2 partial pressure in electrocatalytic CO2 reduction (CO2RR) to multicarbon (C2+) products has traditionally been considered detrimental due to mass transfer limitations and competitive hydrogen evolution. However, our systematic investigations from 2023 to 2026 reveal a counter-intuitive paradigm: under dilute CO2 feed ranging from 25% to pure CO2, with peak intensity at 25–50%, the C2+ selectivity of copper-based catalysts not only matches but can surpass the pure CO2 baseline. We define this phenomenon as the CO2 Concentration Inversion Effect, characterized by two inseparable features: (1) a concentration inversion where C2+ Faradaic efficiency under dilute CO2 (25% to pure CO2) exceeds the pure CO2 baseline for a given catalyst, with maximum enhancement typically observed at 25–50% CO2; and (2) a compositional inversion where catalysts optimal for pure CO2 (e.g., Cu2O-rich Ag@(Cu2O)3.0) drastically underperform in dilute CO2, while Ag-rich Ag@(Cu2O)0.75 becomes the optimal candidate. Quantitative mechanistic studies demonstrate that the rate-determining step (RDS) shifts from C–C coupling (pure CO2 regime) to *CO supply (dilute CO2 regime), with the *CO C–C coupling efficiency reaching up to 79.3% under 25% CO2. We further establish a design rule for dilute CO2 electrocatalysis: balancing *CO generation capacity with C–C coupling site availability, distinct from the optimization logic for pure CO2 systems. This concept redefines catalyst design for direct conversion of industrial flue gas to high-value C2+ products. The full boundary conditions of this effect remain an active area of investigation. Confined to copper-based catalysts capable of C–C coupling, we propose that it operates within a kinetic window governed by the balance between *CO generation and C–C coupling capacity. While effective from ~25% CO2 up to pure CO2, the precise concentration boundaries are intrinsically linked to the specific catalyst compositionpreliminary unpublished results from our laboratory on CuTCPP-derived Cu catalysts indicate that the optimal inversion concentration can extend to ~75% CO2, further corroborating the catalyst-tunable nature of the kinetic window.",
+      "methods_summary": "Confined to copper-based catalysts capable of C–C coupling, we propose that it operates within a kinetic window governed by the balance between *CO generation and C–C coupling capacity. While effective from ~25% CO2 up to pure CO2, the precise concentration boundaries are intrinsically linked to the specific catalyst compositionpreliminary unpublished results from our laboratory on CuTCPP-derived Cu catalysts indicate that the optimal inversion concentration can extend to ~75% CO2, further corroborating the catalyst-tunable nature of the kinetic window.",
+      "key_findings": "However, our systematic investigations from 2023 to 2026 reveal a counter-intuitive paradigm: under dilute CO2 feed ranging from 25% to pure CO2, with peak intensity at 25–50%, the C2+ selectivity of copper-based catalysts not only matches but can surpass the pure CO2 baseline. We define this phenomenon as the CO2 Concentration Inversion Effect, characterized by two inseparable features: (1) a concentration inversion where C2+ Faradaic efficiency under dilute CO2 (25% to pure CO2) exceeds the pure CO2 baseline for a given catalyst, with maximum enhancement typically observed at 25–50% CO2; and (2) a compositional inversion where catalysts optimal for pure CO2 (e.g., Cu2O-rich Ag@(Cu2O)3.0) drastically underperform in dilute CO2, while Ag-rich Ag@(Cu2O)0.75 becomes the optimal candidate.",
+      "tags": [
+        "co2",
+        "mechanistic",
+        "kinetic",
+        "optimization",
+        "concentration",
+        "faradaic efficiency",
+        "selectivity"
+      ],
+      "score": 74,
+      "url": "https://doi.org/10.26434/chemrxiv.15006687/v3",
+      "archive": false,
+      "pushed_date": "2026-12-12"
+    },
     {
       "id": "W7240070640",
       "doi": "https://doi.org/10.18910/107114",
@@ -35,7 +67,7 @@
       ],
       "score": 74,
       "url": "https://doi.org/10.18910/107114",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-12-11"
     },
     {
