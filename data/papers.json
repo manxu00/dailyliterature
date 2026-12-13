@@ -1,13 +1,43 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 12",
-  "last_updated": "2026-12-12 23:50 CET",
+  "brief_date": "2026 · 12 · 13",
+  "last_updated": "2026-12-13 23:25 CET",
   "target_daily": 10,
-  "match_score": 0,
+  "match_score": 75,
   "search_state": {
-    "backfill_page": 33
+    "backfill_page": 35
   },
   "papers": [
+    {
+      "id": "W7248869618",
+      "doi": "https://doi.org/10.1016/j.rineng.2026.114645",
+      "title": "Capillary-confined metal-free organic coverage decouples CO2 reduction flux from Li2CO3 crystallinity in Li-CO2 batteries",
+      "topic": "core",
+      "topic_label": "Organic CO₂ electrosynthesis",
+      "journal": "Results in Engineering",
+      "journal_issn": [
+        "2590-1230"
+      ],
+      "impact_factor": null,
+      "quartile": null,
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-12-08",
+      "abstract": "Aprotic Li-CO₂ batteries enable a four-electron reaction that couples electrochemical energy storage with CO₂ fixation into Li₂CO₃, but their reversibility remains limited by sluggish Li stripping, Li⁺ (de)solvation, CO₂ reduction, and Li₂CO₃ formation. Here, a metal-free poly(cis-5,5-DMBTA-derived) organic coverage (OC) is introduced onto multi-walled carbon nanotubes (MWCNTs) through capillary-driven confinement to regulate these coupled interfacial processes. Molecularly dissolved OC infiltrates the nanoscale intertube channels of MWCNTs and is anchored onto graphitic walls through multipoint π–π, CH–π, and NH–π interactions, forming a conformal amorphous organic sheath after solvent removal. The resulting graphitic-π-anchored OC modifies the local Li⁺ coordination environment and facilitates Li⁺ transport toward the cathode interface, as supported by multinuclear NMR analysis. Meanwhile, OC enhances CO₂ interaction at the cathode and promotes spatially regulated Li₂CO₃ nucleation, yielding more accessible discharge-product deposition without detectable CO or Li₂C₂O₄ intermediates. Coupling the OC-modified cathode with a poly(vinylidene fluoride-co-hexafluoropropylene) (PVdF-HFP)-protected Li anode suppresses Li-metal corrosion and regulates Li⁺ flux, further improving interfacial stability. Consequently, the full cell delivers a reduced polarization of ≈0.8 V, a round-trip energy efficiency of ≈92%, a first-discharge capacity of 11,500 mAh g⁻¹ at 100 mA g⁻¹, and stable cycling over 300 cycles. The capillary-confined organic interphase provides a metal-free strategy for decoupling and regulating cathode-side CO₂ interaction and Li₂CO₃ deposition from anode-side Li-metal stability, enabling reversible and high-capacity Li-CO₂ electrochemistry.",
+      "methods_summary": "The resulting graphitic-π-anchored OC modifies the local Li⁺ coordination environment and facilitates Li⁺ transport toward the cathode interface, as supported by multinuclear NMR analysis.",
+      "key_findings": "Meanwhile, OC enhances CO₂ interaction at the cathode and promotes spatially regulated Li₂CO₃ nucleation, yielding more accessible discharge-product deposition without detectable CO or Li₂C₂O₄ intermediates.",
+      "tags": [
+        "co2 fixation",
+        "co2",
+        "intermediate",
+        "solvent",
+        "yield"
+      ],
+      "score": 75,
+      "url": "https://doi.org/10.1016/j.rineng.2026.114645",
+      "archive": false,
+      "pushed_date": "2026-12-13"
+    },
     {
       "id": "W7171635881",
       "doi": "https://doi.org/10.26434/chemrxiv.15006687/v3",
