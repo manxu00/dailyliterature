@@ -1,11 +1,11 @@
 {
   "version": 4,
   "brief_date": "2026 · 12 · 16",
-  "last_updated": "2026-12-16 03:42 CET",
+  "last_updated": "2026-12-16 18:40 CET",
   "target_daily": 10,
-  "match_score": 99,
+  "match_score": 0,
   "search_state": {
-    "backfill_page": 39
+    "backfill_page": 41
   },
   "papers": [
     {
@@ -35,7 +35,7 @@
       ],
       "score": 99,
       "url": "https://doi.org/10.83197/2489",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-12-16"
     },
     {
