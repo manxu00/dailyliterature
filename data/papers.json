@@ -1,13 +1,45 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 16",
-  "last_updated": "2026-12-16 18:40 CET",
+  "brief_date": "2026 · 12 · 17",
+  "last_updated": "2026-12-17 14:53 CET",
   "target_daily": 10,
-  "match_score": 0,
+  "match_score": 72,
   "search_state": {
-    "backfill_page": 41
+    "backfill_page": 43
   },
   "papers": [
+    {
+      "id": "W7249655302",
+      "doi": "https://doi.org/10.1002/anie.3269467",
+      "title": "Covalent Organic Framework Integration Regulates Active Hydrogen for Selective Urea Electrosynthesis",
+      "topic": "mechanism",
+      "topic_label": "Electroanalysis & mechanism",
+      "journal": "Angewandte Chemie International Edition",
+      "journal_issn": [
+        "1433-7851",
+        "1521-3773"
+      ],
+      "impact_factor": "17.6",
+      "quartile": "JCR Q1",
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-12-09",
+      "abstract": "Electrocatalytic urea synthesis from nitrate and CO2 relies on the generation and utilization of active hydrogen (*H) to enable nitrogen hydrogenation and subsequent C─N coupling. Insufficient *H restricts the formation of nitrogen intermediates, whereas excessive *H promotes parasitic hydrogen evolution and nitrate overreduction to ammonia. Here, we develop a bipyridine-containing covalent organic framework (COF)-integrated CuPdRu0.5 catalyst to construct a coordinating interfacial microenvironment for regulating *H-mediated reaction pathways. The catalyst contains CuPd alloy and Ru-rich domains integrated within the COF, in which Ru provides favorable adsorption sites for H2O and NO3 -, bipyridine regulates *H adsorption, and CuPd promotes the retention and conversion of CO2-derived intermediates. Density functional theory (DFT) calculations reveal that COF incorporation decreases the free-energy changes of water dissociation and C─N coupling from 0.47 to 0.03 eV and from 2.45 to 1.11 eV, respectively. Electrochemical *H adsorption measurements, electron paramagnetic resonance spectroscopy, and operando spectroscopic analyses collectively indicate enhanced matching between *H availability and intermediate consumption, suppressing H2 and NH3 formation. Consequently, CuPdRu0.5/COF delivers a urea yield rate of 215.9 mmol gcat. -1 h-1 and a Faradaic efficiency of 75.2%. This work establishes COF-mediated hydrogen microenvironment regulation as a strategy for selective electrochemical urea synthesis.",
+      "methods_summary": "Density functional theory (DFT) calculations reveal that COF incorporation decreases the free-energy changes of water dissociation and C─N coupling from 0.47 to 0.03 eV and from 2.45 to 1.11 eV, respectively. Electrochemical *H adsorption measurements, electron paramagnetic resonance spectroscopy, and operando spectroscopic analyses collectively indicate enhanced matching between *H availability and intermediate consumption, suppressing H2 and NH3 formation.",
+      "key_findings": "The catalyst contains CuPd alloy and Ru-rich domains integrated within the COF, in which Ru provides favorable adsorption sites for H2O and NO3 -, bipyridine regulates *H adsorption, and CuPd promotes the retention and conversion of CO2-derived intermediates. Consequently, CuPdRu0.5/COF delivers a urea yield rate of 215.9 mmol gcat. -1 h-1 and a Faradaic efficiency of 75.2%.",
+      "tags": [
+        "co2",
+        "intermediate",
+        "density functional theory",
+        "operando",
+        "faradaic efficiency",
+        "yield"
+      ],
+      "score": 72,
+      "url": "https://doi.org/10.1002/anie.3269467",
+      "archive": false,
+      "pushed_date": "2026-12-17"
+    },
     {
       "id": "W7208341922",
       "doi": "https://doi.org/10.83197/2489",
