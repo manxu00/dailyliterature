@@ -1,11 +1,11 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 17",
-  "last_updated": "2026-12-17 14:53 CET",
+  "brief_date": "2026 · 12 · 18",
+  "last_updated": "2026-12-18 14:29 CET",
   "target_daily": 10,
-  "match_score": 72,
+  "match_score": 0,
   "search_state": {
-    "backfill_page": 43
+    "backfill_page": 45
   },
   "papers": [
     {
@@ -37,7 +37,7 @@
       ],
       "score": 72,
       "url": "https://doi.org/10.1002/anie.3269467",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-12-17"
     },
     {
