@@ -1,13 +1,44 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 20",
-  "last_updated": "2026-12-20 13:57 CET",
+  "brief_date": "2026 · 12 · 21",
+  "last_updated": "2026-12-21 17:26 CET",
   "target_daily": 10,
-  "match_score": 0,
+  "match_score": 87,
   "search_state": {
-    "backfill_page": 49
+    "backfill_page": 51
   },
   "papers": [
+    {
+      "id": "W7251889464",
+      "doi": "https://doi.org/10.26434/chemrxiv.15013918/v1",
+      "title": "Activating CO2 Fixation over Co-Doped Ti3C2TX: Efficient Synthesis of 2-Oxazolidinones under Mild Conditions",
+      "topic": "core",
+      "topic_label": "Organic CO₂ electrosynthesis",
+      "journal": "ChemRxiv",
+      "journal_issn": [
+        "2573-2293"
+      ],
+      "impact_factor": null,
+      "quartile": null,
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-12-14",
+      "abstract": "The development of heterogeneous catalysts for CO2 utilization is important for converting an abundant carbon resource into value-added chemicals under mild conditions. Herein, we report a cobalt-doped Ti3C2Tx MXene as a heterogeneous catalyst for the carboxylative cyclization of propargylic amines with CO2 to 2-oxazolidinones. Cobalt incorporation enhances the catalytic performance, increasing the product yield from 58% to 99% compared with pristine MXene to the optimized 40 wt% Co@MX catalyst. Structural, spectroscopic, and surface analyses indicate that cobalt incorporation modifies the surface chemistry and enhances the specific surface area of MXene to 49.94 m2 g-1. The catalyst exhibits good substrate compatibility and reusability, demonstrating its potential for catalytic CO2 utilization. DFT studies provide insight into CO2 activation and the carboxylative pathways, identifying a transition state associated with C-O bond formation between the carbamate intermediate and alkyne. The calculated transition-state free energy is 20.76 kcal mol-1, and the overall reaction is exothermic with a Gibbs free energy change of 37.82 kcal mol-1, supporting the feasibility of the proposed reaction pathways. These findings highlight cobalt incorporation as an effective strategy for tailoring MXene-based catalysts for the utilization of CO2 under mild conditions.",
+      "methods_summary": "DFT studies provide insight into CO2 activation and the carboxylative pathways, identifying a transition state associated with C-O bond formation between the carbamate intermediate and alkyne.",
+      "key_findings": "Cobalt incorporation enhances the catalytic performance, increasing the product yield from 58% to 99% compared with pristine MXene to the optimized 40 wt% Co@MX catalyst. DFT studies provide insight into CO2 activation and the carboxylative pathways, identifying a transition state associated with C-O bond formation between the carbamate intermediate and alkyne.",
+      "tags": [
+        "carboxylative cyclization",
+        "co2 fixation",
+        "co2",
+        "intermediate",
+        "dft",
+        "yield"
+      ],
+      "score": 87,
+      "url": "https://doi.org/10.26434/chemrxiv.15013918/v1",
+      "archive": false,
+      "pushed_date": "2026-12-21"
+    },
     {
       "id": "W7249655302",
       "doi": "https://doi.org/10.1002/anie.3269467",
