@@ -1,11 +1,11 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 21",
-  "last_updated": "2026-12-21 17:26 CET",
+  "brief_date": "2026 · 12 · 22",
+  "last_updated": "2026-12-22 15:42 CET",
   "target_daily": 10,
-  "match_score": 87,
+  "match_score": 0,
   "search_state": {
-    "backfill_page": 51
+    "backfill_page": 53
   },
   "papers": [
     {
@@ -36,7 +36,7 @@
       ],
       "score": 87,
       "url": "https://doi.org/10.26434/chemrxiv.15013918/v1",
-      "archive": false,
+      "archive": true,
       "pushed_date": "2026-12-21"
     },
     {
