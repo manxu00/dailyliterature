@@ -1,13 +1,47 @@
 {
   "version": 4,
-  "brief_date": "2026 · 12 · 29",
-  "last_updated": "2026-12-29 16:31 CET",
+  "brief_date": "2026 · 12 · 30",
+  "last_updated": "2026-12-30 15:47 CET",
   "target_daily": 10,
-  "match_score": 0,
+  "match_score": 83,
   "search_state": {
-    "backfill_page": 67
+    "backfill_page": 69
   },
   "papers": [
+    {
+      "id": "W7162863672",
+      "doi": "https://doi.org/10.1021/jacs.6c00509",
+      "title": "One-Pot Electrochemical Synthesis of (Hydroxyamino)methanesulfonate from CO 2, Nitrate/Nitrite, and Sulfite",
+      "topic": "mechanism",
+      "topic_label": "Electroanalysis & mechanism",
+      "journal": "Journal of the American Chemical Society",
+      "journal_issn": [
+        "0002-7863",
+        "1520-5126",
+        "1943-2984"
+      ],
+      "impact_factor": "16.6",
+      "quartile": "JCR Q1",
+      "metric_year": "Current 2-year JIF / 2025 metrics snapshot",
+      "year": 2026,
+      "publication_date": "2026-05-30",
+      "abstract": "Carbon-heteroatom (C-X, X = N, S, P, etc.) coupling represents a promising strategy to diversify the product scope of the electrocatalytic CO2 reduction reaction (eCO2RR). To date, most studies have focused on single C-X bond formation between CO2 and one heteroatom source in one electrochemical reaction. The formation of multiple C-X bonds in eCO2RR remains largely unexplored due to the inherent complexity of multicomponent and multistep reaction pathways. Herein, we report, for the first time, the formation of multiple C-X bonds in eCO2RR, where (hydroxyamino)methanesulfonate (HAMS), a compound containing both C-N and C-S bonds, is synthesized via electroreduction of CO2 in an electrolyte solution containing nitrate/nitrite (NO3-/NO2-) and sulfite (SO32-) using a cobalt phthalocyanine supported on the carbon nanotube (CoPc/CNT) catalyst. Mechanistic studies and theoretical calculations reveal that the formation of HAMS proceeds via C-N coupling followed by C-S bond formation. By adjusting the electrolyte composition, the maximum faradaic efficiency of 5.8% and the highest partial current density of -2.4 mA cm-2 were achieved for HAMS. This work demonstrates a rare one-pot electrosynthesis of products with multiple C-X bonds (i.e., involving both C-N and C-S coupling) and provides a new route toward constructing functionally complex molecules from simple, abundant precursors.",
+      "methods_summary": "Carbon-heteroatom (C-X, X = N, S, P, etc.) coupling represents a promising strategy to diversify the product scope of the electrocatalytic CO2 reduction reaction (eCO2RR).",
+      "key_findings": "By adjusting the electrolyte composition, the maximum faradaic efficiency of 5.8% and the highest partial current density of -2.4 mA cm-2 were achieved for HAMS.",
+      "tags": [
+        "electrochemical synthesis",
+        "co2",
+        "mechanistic",
+        "epr",
+        "electrolyte",
+        "current density",
+        "faradaic efficiency"
+      ],
+      "score": 83,
+      "url": "https://doi.org/10.1021/jacs.6c00509",
+      "archive": false,
+      "pushed_date": "2026-12-30"
+    },
     {
       "id": "W7251889464",
       "doi": "https://doi.org/10.26434/chemrxiv.15013918/v1",
