@@ -1,11 +1,11 @@
 {
   "version": 4,
-  "brief_date": "2027 · 01 · 01",
-  "last_updated": "2027-01-01 16:28 CET",
+  "brief_date": "2027 · 01 · 02",
+  "last_updated": "2027-01-02 15:10 CET",
   "target_daily": 10,
   "match_score": 0,
   "search_state": {
-    "backfill_page": 73
+    "backfill_page": 75
   },
   "papers": [
     {
